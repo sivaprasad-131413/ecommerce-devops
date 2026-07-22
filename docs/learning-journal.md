@@ -27,16 +27,33 @@ Tasks completed:
 
 ### Commands
 
- git clone (we clone the repository to our local machine)
- git add   (we add the files to the staging area)
- git commit (we commit the changes to the local repository)
- git push (we push the changes to the remote repository)
+- git clone – Clone the remote repository to the local machine.
+- git add – Stage changes before committing.
+- git commit -m "message" – Save changes to the local repository.
+- git push – Push commits to the remote repository.
+- git pull – Fetch and merge the latest changes from the remote repository.
 
- ### Real-time Notes
+ ### Real-Time Git Workflow
 
- In our daily work, we use Git pull to get the latest changes from the remote repository. We can see the changes made by the team members. 
- If we can do any changes in the code by the end of the day, first we need to check the status of the repository using git status command. If there are any changes, we need to add and commit the changes before pushing them to the remote repository. By using git add . we stage all the changes and then we can commit them using git commit -m "Commit message". always need to write a proper commit massage to understad the changes made in the code. After committing the changes, we can push them to the remote repository using git push command. Before pushing the changes, we need to make sure that we are on the correct branch. we have created a feature branch for our work, so we need to switch to that branch using git checkout <feature-branch> command. After switching to the correct branch, we can push the changes to the remote repository.
+1. Pull the latest code
 
+git pull
+
+2. Check repository status
+
+git status
+
+3. Stage changes
+
+git add .
+
+4. Commit changes
+
+git commit -m "Added Linux learning journal"
+
+5. Push to feature branch
+
+git push origin feature/day2-linux
 
 
  ---------------------------
@@ -79,6 +96,16 @@ Tasks completed:
     - ssh (secure shell for remote access)
     - scp (secure copy files between hosts)
 
+
+| Command | Purpose |
+|---------|----------|
+| pwd | Print current working directory |
+| ls | List files and folders |
+| cd | Change directory |
+| mkdir | Create directory |
+| touch | Create file |
+| cp | Copy files |
+| mv | Move or rename files |
 -----
 
 ###### Linux Production Trobleshooting Checklist
